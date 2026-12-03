@@ -1,0 +1,12 @@
+/* Sistema de diseño del dashboard (copia de apps/admin/src/styles): mismas clases ax-*, tokens y modo oscuro. */
+@import '../styles/app.css';
+
+/* Nombres cortos que usan las pantallas del CRM, atados a los tokens del sistema (cambian solos con el tema). */
+@theme {
+  --color-brand: var(--ax-accent);
+  --color-brand-dark: var(--ax-accent-hover);
+  --color-tinta: var(--ax-text-strong);
+  --color-suave: var(--ax-text-muted);
+  --color-linea: var(--ax-border);
+  --color-fondo: var(--ax-surface-subtle);
+}
